@@ -1,0 +1,83 @@
+{
+  "name": "M. Agus Hayyudin",
+  "handle": "juru-maker.",
+  "username": "zhayyn",
+  "location": "Semarang, Indonesia",
+  "availability": "Fokus saat ini: Web Observability, Hardened Linux/Docker Infra & Guardrailed AI Agents",
+  "roleHeadline": "Systems Analyst & Full-Stack Infrastructure Engineer",
+  "heroSummary": "Saya membangun aplikasi web publik yang cepat dan teraudit, infrastruktur server Linux/Docker tanpa port terbuka, serta alur kerja otomasi berbasis AI dengan batas keamanan yang ketat. Ketika sebuah halaman melambat atau layanan terganggu, saya merancang instrumen agar penyebabnya dapat direproduksi dan diuji ulang secara objektif.",
+  "aboutNarrative": "Berangkat dari kebutuhan nyata layanan publik dan sistem peradilan di Indonesia, pekerjaan saya berfokus menjembatani rekayasa perangkat lunak modern dengan keandalan infrastruktur produksi. Setiap solusi dirancang agar ringkas dikelola operator, aman secara bawaan (zero-trust & sanitasi input), dan memiliki jejak verifikasi otomatis.",
+  "metrics": [
+    { "label": "Flagship Systems", "value": "5 Repos" },
+    { "label": "Automated Tests (Juru)", "value": "44+ Suites" },
+    { "label": "Exposure Surface", "value": "Zero Host Ports" },
+    { "label": "Base Location", "value": "Semarang, ID" }
+  ],
+  "principles": [
+    {
+      "title": "Keep a checkpoint",
+      "detail": "Selalu tinggalkan sistem dalam kondisi kerja yang terverifikasi dan mudah dipulihkan."
+    },
+    {
+      "title": "Study the last run",
+      "detail": "Reproduksi kegagalan dengan jejak bukti nyata sebelum mengubah logika aplikasi."
+    },
+    {
+      "title": "Earn the next level",
+      "detail": "Pisahkan kredensial ke environment, otomatisasi pengujian, dan jaga akuntabilitas setiap agen AI."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "web-eng",
+      "title": "Web & Application Engineering",
+      "description": "Membangun antarmuka cepat, API deterministik, dan sistem informasi publik yang ramah aksesibilitas.",
+      "items": ["TypeScript", "React & Vite", "PHP & Laravel 13", "WordPress Hardening", "Tailwind CSS", "Capacitor Android"]
+    },
+    {
+      "id": "infra-devops",
+      "title": "Linux, Networking & Infrastructure",
+      "description": "Merancang arsitektur server terisolasi, orkestrasi kontainer, dan diagnostik jaringan edge.",
+      "items": ["Linux Server", "Docker Compose", "Nginx & PHP-FPM", "Cloudflare Workers / D1", "Cloudflare Tunnel", "MariaDB, Redis & SQLite"]
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI Agents & Workflow Automation",
+      "description": "Menyusun arsitektur multi-agent dengan pemisahan hak akses, whitelist perintah, dan approval gates.",
+      "items": ["Multi-Agent Workflows", "OpenClaw Skills", "GitHub Actions CI/CD", "Bash & Python Scripting", "NDJSON Telemetry"]
+    },
+    {
+      "id": "security-compliance",
+      "title": "Security & Public Compliance",
+      "description": "Menerapkan pertahanan berlapis pada unggahan berkas, header keamanan HTTP, dan standar layanan publik.",
+      "items": ["OWASP Top 10", "ClamAV Upload Quarantine", "CSP Nonce & MFA TOTP", "SSRF Guard & DoH", "WCAG 2.2 Accessibility"]
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2023 – 2024",
+      "title": "Fondasi Komputasi Data & Aplikasi Perkantoran Klasik",
+      "detail": "Memulai eksplorasi komputasi statistik dengan R serta membangun dan memelihara sistem persuratan, antrean, dan buku tamu digital berbasis PHP/MySQL.",
+      "tags": ["R", "PHP", "MySQL", "CodeIgniter"]
+    },
+    {
+      "period": "2025 – Awal 2026",
+      "title": "Containerized GovTech & Hardening Infrastruktur Linux",
+      "detail": "Bertransisi ke arsitektur Docker Compose berlapis dengan Laravel 13, Redis, ClamAV antivirus quarantine, Cloudflare Tunnel tanpa port terbuka, serta Starter Kit WordPress standar SINOVA.",
+      "tags": ["Laravel 13", "Docker", "ClamAV", "Cloudflare Tunnel", "WordPress"]
+    },
+    {
+      "period": "Akhir 2026 – Kini",
+      "title": "Ekosistem Juru & Guardrailed AI DevOps",
+      "detail": "Merilis platform observabilitas web (Juru Website di Cloudflare Workers/D1), diagnostik jaringan Bufferbloat & APN (Juru Speedtest), serta kerangka kerja multi-agent berorientasi keamanan (SenopaTEA).",
+      "tags": ["TypeScript", "Cloudflare D1", "Capacitor", "AI Agents", "OWASP"]
+    }
+  ],
+  "contact": {
+    "github": "https://github.com/zhayyn",
+    "linkedin": "https://www.linkedin.com/in/",
+    "email": "kang.devlp@gmail.com",
+    "website": "https://website.juru.ai.id",
+    "blog": "https://desablockchain.com"
+  }
+}

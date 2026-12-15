@@ -1,0 +1,81 @@
+[
+  {
+    "id": "juru-website",
+    "name": "Juru Website",
+    "flagship": true,
+    "categories": ["Web", "Infrastruktur"],
+    "summary": "Platform evaluasi performa, aksesibilitas, header keamanan HTTP, dan kepatuhan layanan publik dengan real-time NDJSON streaming serta skor deterministik juru-score-v2.",
+    "highlight": "44 automated tests · Real-time NDJSON streaming · Dual Express & Workers runtime",
+    "stack": ["TypeScript", "React", "Express", "Cloudflare Workers", "D1 / SQLite", "Lighthouse"],
+    "repoUrl": "https://github.com/zhayyn/juru-website",
+    "demoUrl": "https://website.juru.ai.id",
+    "demoLabel": "Live Demo"
+  },
+  {
+    "id": "juru-speedtest",
+    "name": "Juru Speedtest",
+    "flagship": true,
+    "categories": ["Web", "Infrastruktur"],
+    "summary": "Instrumen diagnostik kecepatan internet dan analisis loaded latency (Bufferbloat) via Cloudflare Edge, lengkap dengan perbandingan Sebelum-vs-Sesudah dan lab optimasi APN Indonesia.",
+    "highlight": "Bufferbloat loaded latency · 31 Indonesian APN profiles · Web & Android",
+    "stack": ["TypeScript", "React", "Capacitor Android", "Cloudflare Edge", "Docker", "Cloud Run"],
+    "repoUrl": "https://github.com/zhayyn/juru-speedtest",
+    "demoUrl": null
+  },
+  {
+    "id": "ppid",
+    "name": "PPID Digital Platform",
+    "flagship": true,
+    "categories": ["Web", "Infrastruktur"],
+    "summary": "Portal layanan keterbukaan informasi publik dan pengajuan keberatan berbasis React/Vite serta Laravel 13 dalam arsitektur kontainer terisolasi dengan pemindaian antivirus ClamAV.",
+    "highlight": "Zero exposed host ports · Mandatory ClamAV upload scan · Cloudflare Tunnel",
+    "stack": ["Laravel 13", "React", "Docker", "MariaDB", "Redis", "ClamAV", "Cloudflare Tunnel"],
+    "repoUrl": "https://github.com/zhayyn/ppid",
+    "demoUrl": null
+  },
+  {
+    "id": "pa-wordpress-sinova-starter",
+    "name": "PA SINOVA Starter Kit",
+    "flagship": true,
+    "categories": ["Web", "Infrastruktur"],
+    "summary": "Starter kit WordPress bebas Elementor dan panel kepatuhan 35 kriteria SINOVA dengan MFA TOTP, CSP Nonce, WAF anti-judol, integrasi RSS Putusan MA RI, serta pembaruan 1-klik.",
+    "highlight": "35-criteria compliance · MFA TOTP & CSP Nonce · 1-Click GitHub Update",
+    "stack": ["WordPress", "PHP", "Laravel", "Vue 3", "GitHub Actions", "WCAG 2.2"],
+    "repoUrl": "https://github.com/zhayyn/pa-wordpress-sinova-starter",
+    "demoUrl": "https://github.com/kang-devlp/pa-wordpress-sinova-starter",
+    "demoLabel": "Rilis Aktif v3.0+"
+  },
+  {
+    "id": "senopatea",
+    "name": "SenopaTEA",
+    "flagship": true,
+    "categories": ["AI/Automation", "Infrastruktur"],
+    "summary": "Spesifikasi orkestrasi multi-agent DevOps (@pm, @engineer, @qa, @devops) berfokus keamanan yang memisahkan hak akses peran, whitelist perintah, dan gerbang persetujuan manusia.",
+    "highlight": "4 role-isolated agents · 5-layer Defense-in-Depth · OWASP Top 10 gates",
+    "stack": ["AI Agents", "DevSecOps", "OWASP Top 10", "Markdown / YAML"],
+    "repoUrl": "https://github.com/zhayyn/SenopaTEA",
+    "demoUrl": null
+  },
+  {
+    "id": "audio-anti-gratifikasi",
+    "name": "SuaraPA (Audio Anti-Gratifikasi)",
+    "flagship": false,
+    "categories": ["Web", "AI/Automation"],
+    "summary": "Sistem penjadwalan dan pemutar audio pengumuman terpusat menggunakan Server-Sent Events (SSE) ke browser klien dan dukungan pemutaran langsung di speaker server Linux/Proxmox.",
+    "highlight": "Real-time SSE broadcast · Multi-timezone scheduler · Linux speaker playback",
+    "stack": ["TypeScript", "React", "Express", "SSE", "Linux Audio / Proxmox"],
+    "repoUrl": "https://github.com/zhayyn/audio-anti-gratifikasi",
+    "demoUrl": null
+  },
+  {
+    "id": "pak-prakom",
+    "name": "Pak Prakom",
+    "flagship": false,
+    "categories": ["AI/Automation"],
+    "summary": "Workspace definisi persona asisten AI eksekutif berbasis OpenClaw lengkap dengan protokol memori lintas sesi, katalog agent skills, dan skrip otomasi pencadangan Linux.",
+    "highlight": "Executive AI persona workspace · Skill catalog · Automated Bash backup",
+    "stack": ["OpenClaw", "AI Agents", "Bash", "JavaScript", "Python"],
+    "repoUrl": "https://github.com/zhayyn/pak-prakom",
+    "demoUrl": null
+  }
+]
