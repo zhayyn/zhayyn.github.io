@@ -25,7 +25,7 @@ export function ContactFooter({ profile }: ContactFooterProps) {
               Mari Berdiskusi Tentang Infrastruktur, Web, atau AI Automation
             </h2>
             <p className="mt-1.5 text-sm text-slate-400">
-              {profile.name} ({profile.handle}) · {profile.location}
+              {profile.name} (@{profile.username}) · {profile.location}
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export function ContactFooter({ profile }: ContactFooterProps) {
         </div>
 
         <div className="mt-8 flex flex-col items-start justify-between gap-2 border-t border-slate-800/70 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} {profile.name}. Built with React, TypeScript & Tailwind CSS.</p>
+          <p>© {new Date().getFullYear()} {profile.name} · Built with React, TypeScript & Tailwind CSS.</p>
           <p className="font-mono">Deployed via GitHub Pages Actions</p>
         </div>
       </div>

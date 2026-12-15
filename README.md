@@ -1,6 +1,6 @@
 # `zhayyn.github.io` — Developer Portfolio
 
-Website portofolio teknis statis yang cepat dan ringan untuk **M. Agus Hayyudin (`juru-maker.`)**, dibangun dengan **Vite + React + TypeScript + Tailwind CSS** dan dikonfigurasi untuk deployment otomatis ke **GitHub Pages** melalui GitHub Actions.
+Website portofolio teknis statis yang cepat dan ringan untuk **juru-maker. (`@zhayyn`)**, dibangun dengan **Vite + React + TypeScript + Tailwind CSS** dan dikonfigurasi untuk deployment otomatis ke **GitHub Pages** melalui GitHub Actions.
 
 ---
 
